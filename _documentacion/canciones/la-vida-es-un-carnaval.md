@@ -1,9 +1,11 @@
 ---
 layout: ficha
 title: La vida es un carnaval
-description: Canción destacada en el portal.
+description: 'Grabación de Celia Cruz: Otras agrupaciones.'
 categoria: canciones
 categoria_nombre: Canciones de Celia Cruz
-fuente: /musica.html
-estado: 'Ficha inicial: datos discográficos pendientes de verificación.'
+grabacion: Otras agrupaciones
+fuente: /libro.html
+estado: Compositor, fecha y álbum pendientes de verificación.
 ---
+**Referencia bibliográfica:** Eloy Cepero y Daniel Motola-Pedroso. *Celia Cruz: 100 años inolvidables*. Pedroso Publishing Company LLC, 2025. Capítulo 26, p. 111.
