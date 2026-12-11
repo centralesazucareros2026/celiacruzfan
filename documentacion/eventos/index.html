@@ -1,0 +1,5 @@
+---
+layout: catalogo
+title: "Eventos"
+---
+<h1>Eventos</h1><p><a href="/documentacion.html">Volver al centro documental</a></p>{% assign registros = site.documentacion | where: "categoria", "eventos" | sort: "title" %}{% if registros.size == 0 %}<p>En preparación. Todavía no hay fichas publicadas.</p>{% endif %}<div class="cards">{% for r in registros %}<a class="card" href="{{ r.url }}"><h3>{{ r.title | escape }}</h3><p>{{ r.description | escape }}</p></a>{% endfor %}</div>

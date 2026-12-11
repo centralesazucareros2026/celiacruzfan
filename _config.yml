@@ -1,0 +1,7 @@
+title: Celia Cruz
+url: https://celia.cubanosexitosos.com
+markdown: kramdown
+collections:
+  documentacion:
+    output: true
+    permalink: /documentacion/:path/
